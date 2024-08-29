@@ -1,1 +1,5 @@
-Ingegrantes correo rol
+| Integrantes      | Correo                     | Rol           |
+| ---------------- | -------------------------- | ------------- |       
+| Juan Cangrejo    | jcangrejog@ucentral.edu.co | Desarrollador |
+| Andres Correcha  | acorrecham@ucentral.edu.co | Desarrolador  |
+| Vinni            | vinni9@gmail.com           | Asesor        |
