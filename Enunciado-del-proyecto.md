@@ -6,7 +6,7 @@ Este sistema centralizado facilitará al cliente y a su equipo la planificación
 
 El cliente desea:
 
-> Listar los proyectos: Tener un listado de proyectos donde pueda ver el título, descripción, metodología utilizada, el equipo involucrado y las tareas asociadas a cada proyecto.
+* Listar los proyectos: Tener un listado de proyectos donde pueda ver el título, descripción, metodología utilizada, el equipo involucrado y las tareas asociadas a cada proyecto.
 
 * Agregar proyectos: Poder añadir nuevos proyectos al sistema, especificando el título, la metodología, la descripción y otros detalles relevantes.
 
