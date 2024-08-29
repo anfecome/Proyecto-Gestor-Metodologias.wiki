@@ -1,4 +1,4 @@
-Proyecto gestor de metodologías y tareas
+## # _**Proyecto gestor de metodologías y tareas**_
 
 | Integrantes      | Correo                     | Rol           |
 | ---------------- | -------------------------- | ------------- |       
