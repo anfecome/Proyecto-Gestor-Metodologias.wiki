@@ -1,3 +1,5 @@
+Proyecto gestor de metodologías y tareas
+
 | Integrantes      | Correo                     | Rol           |
 | ---------------- | -------------------------- | ------------- |       
 | Juan Cangrejo    | jcangrejog@ucentral.edu.co | Desarrollador |
