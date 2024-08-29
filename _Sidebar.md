@@ -1,4 +1,4 @@
 Modelo conceptual 
-* Enunciado del proyecto
+* [Enunciado del proyecto](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Enunciado-del-proyecto)
 
 ***
