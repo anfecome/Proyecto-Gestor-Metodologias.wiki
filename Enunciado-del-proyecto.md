@@ -2,7 +2,7 @@ El cliente, quien es una persona que ha gestionado proyectos y tareas a lo largo
 
 Para solucionar estos desafíos, el cliente necesita que le sea desarrollado un sistema que le permita organizar y supervisar todos sus proyectos y tareas en un solo lugar. El sistema debe ofrecer la flexibilidad de agregar nuevos proyectos y tareas en cualquier momento, así como la capacidad de actualizar o eliminar información cuando sea necesario. Además, el cliente requiere poder realizar búsquedas rápidas para encontrar proyectos, tareas y el tiempo de vencimiento de las mismas.
 
-Este sistema facilitará al cliente la planificación, ejecución y seguimiento de sus proyectos, mejorando así la eficiencia y efectividad de su trabajo diario.
+Este sistema facilitará al cliente la planificación, ejecución y seguimiento de sus proyectos, mejorando así la eficiencia y efectividad de su trabajo diario. De igual forma, realizará distintos reportes del proyecto en curso para controlar su ejecución y tener una trazabilidad de sus tareas.
 
 El cliente desea:
 
