@@ -12,7 +12,7 @@ Análisis
 ***
 
 Diseño UML de la solución
-*[Diseño UML de la solución](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Dise%C3%B1o-UML-de-la-soluci%C3%B3n)
+* [Diseño UML de la solución](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Dise%C3%B1o-UML-de-la-soluci%C3%B3n)
 
 ***
 
