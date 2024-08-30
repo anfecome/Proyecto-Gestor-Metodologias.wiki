@@ -3,3 +3,5 @@ Modelo conceptual
 * [Modelo conceptual](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Modelo-conceptual)
 
 ***
+
+Análisis
