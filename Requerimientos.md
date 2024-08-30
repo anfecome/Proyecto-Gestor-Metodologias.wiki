@@ -2,6 +2,7 @@
 
 | Código      |    Descripción                  | Rol           | Usuario Funcional|
 | ---------------- | -------------------------- | ------------- |------------------|       
-| Juan Cangrejo    | jcangrejog@ucentral.edu.co | Desarrollador |                  | 
-| Andrés Correcha  | acorrecham@ucentral.edu.co | Desarrolador  |                  | 
+| RQ01    | Realizar un listado de los 
+              proyectos creados en el sistema.  | Desarrollador |                  | 
+| RQ02  | acorrecham@ucentral.edu.co | Desarrolador  |                  | 
 | Vinni            | vinni9@gmail.com           | Asesor        |                  |
