@@ -4,4 +4,4 @@
 | ---------------- | -------------------------------------------------- | ------------- |------------------|       
 | RQ01    | Realizar un listado de los proyectos creados en el sistema.  | Desarrollador |                  | 
 | RQ02    | Permitir crear los proyectos en la interfaz del programa| Desarrolador  |                  | 
-| RQ03    | Asignar los tiempos para la ejecución del proyecto y de cada una de sus tareas| Asesor        |                  |
+| RQ03    | Asignar los tiempos para la ejecución del proyecto y de cada una de sus tareas| Asesor        | |
