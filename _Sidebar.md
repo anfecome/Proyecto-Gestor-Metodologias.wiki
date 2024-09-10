@@ -7,7 +7,7 @@ Modelo conceptual
 Análisis
 * [Requerimientos](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Requerimientos)
 * [Casos de uso](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Casos-de-uso)
-* [Historias de usuario](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Historias-de-usuario)
+* [Plantillas de casos de uso](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Plantillas-casos-de-uso)
 
 ***
 
