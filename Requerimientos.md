@@ -3,7 +3,7 @@
 | Código      |    Descripción                  | Rol           | Usuario Funcional|
 | ---------------- | -------------------------------------------------- | ------------- |------------------|       
 | RQ01    | Autenticar a los usuarios del sistema mediante el uso de cuentas de usuario (con nombre de usuario y contraseña)| Desarrollador        | |
-| RQ02    | Permitir agregar los proyectos a través de la interfaz del programa  Desarrollador |                  | 
+| RQ02    | Permitir agregar los proyectos a través de la interfaz del programa  |     Desarrollador     | 
 | RQ03    | Realizar un listado de los proyectos creados en el sistema | Desarrolador  |                  | 
 | RQ04    | Modificar los proyectos existentes| Desarrollador| |
 | RQ05    | Generar la lista de tareas para el desarrollo del proyecto| Desarrolador  |                  | 
