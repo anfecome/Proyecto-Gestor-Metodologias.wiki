@@ -8,8 +8,8 @@
 | RQ04    | Permitir a los usuarios autenticados unirse a proyectos existentes a través de un link generado por el creador del proyecto, la opción deberá estar en el menú de operaciones | Usuario | Profesor
 | RQ05   | Realizar un listado de los proyectos creados en el sistema de tal forma que se puedan ver cuántos proyectos hay en total (cerrados y pendientes), deberá estar en el menú de operaciones| Usuario | Profesor|                 
 | RQ06    | Modificar los proyectos creados en el sistema, se podrá modificar la descripción, el tiempo de vencimiento, eliminar o agregar usuarios (administradores), marcar tareas como cerradas, cambiar descripción y plazo de vencimiento de tareas. También se podrán establecer preferencias de notificaciones (personalmente)| Usuario | Profesor | 
-| RQ06    | Crear las tareas necesarias para el correcto desarrollo del proyecto | Usuario | Profesor |
-| RQ07    | Listar las tareas del proyecto creado con el fin de mostrar quién es el usuario encargado de cada tarea | Usuario | Profesor |
+| RQ07    | Crear las tareas necesarias para el correcto desarrollo del proyecto, se deberá modificar el proyecto para crear más tareas | Usuario | Profesor |
+| RQ08    | Listar las tareas del proyecto, deberá mostrarse en cada proyecto, deberá incluir la descripción de la tarea, los usuarios asignados y el tiempo de vencimiento  | Usuario | Profesor |
 | RQ08    | Asignar los tiempos para la ejecución del proyecto y de cada una de sus tareas | Usuario | Profesor |
 | RQ09    | Asignar los responsables de cada una de las tareas creadas en el proyecto | Usuario | Profesor |
 | RQ010    | Modificar las tareas del proyecto en término de plazos y usuarios responsables | Usuario | Profesor |
