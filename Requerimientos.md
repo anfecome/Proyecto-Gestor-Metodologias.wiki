@@ -2,10 +2,10 @@
 
 | Código      |    Descripción                  | Rol           | Usuario Funcional|
 | ---------------- | -------------------------------------------------- | ------------- |------------------|       
-| RQ01    | Autenticar a los usuarios del sistema mediante el uso de cuentas de usuario (con nombre de usuario y contraseña)| Desarrollador        | |
-| RQ02    | Permitir a los usuarios autenticados crear nuevos proyectos a través de la interfaz del programa  |     Desarrollador     | 
-| RQ03    | Realizar un listado de los proyectos creados en el sistema de tal forma que se puedan ver cuántos proyectos hay en total | Desarrolador  |                 
-| RQ04    | Modificar los proyectos creados en el sistema, de forma que se puedan cambiar aspectos tales como el plazo del proyecto y| Desarrollador| |
+| RQ01    | Autenticar a los usuarios del sistema mediante el uso de cuentas de usuario (con nombre de usuario y contraseña)| Usuario | Profesor |
+| RQ02    | Permitir a los usuarios autenticados crear nuevos proyectos a través de la interfaz del programa  | Usuario | Profesor |
+| RQ03    | Realizar un listado de los proyectos creados en el sistema de tal forma que se puedan ver cuántos proyectos hay en total | Usuario | Profesor||                 
+| RQ04    | Modificar los proyectos creados en el sistema, de forma que se puedan cambiar aspectos tales como el plazo del proyecto y| Usuario | Profesor | 
 | RQ05    | Crear las tareas necesarias para el correcto desarrollo del proyecto| Desarrolador  |                  | 
 | RQ06    | Listar las tareas del proyecto creado con el fin de mostrar quién es el usuario encargado de cada tarea| Desarrollador        | |
 | RQ07    | Asignar los tiempos para la ejecución del proyecto y de cada una de sus tareas| Desarrollador        | |
