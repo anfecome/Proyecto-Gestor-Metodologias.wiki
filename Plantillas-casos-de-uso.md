@@ -18,7 +18,7 @@
 | -----| ---- |
 | < < 1. Ingresar a la aplicación y presionar el botón "Iniciar sesión"> > |  |
 | | < < 2. Solicitar el diligenciamiento de los campos "Nombre de usuario" y "Contraseña"> >  |
-| | < < 3. Digitar el nombre de usuario y la contraseña asignados y presionar el botón "Ingresar"> >  |
+| < < 3. Digitar el nombre de usuario y la contraseña asignados y presionar el botón "Ingresar"> >  |
 | | < < 4. Validar la información digitada por el usuario y en caso de ser correcta concederle el acceso.> >  |
 
 ## Excepciones
