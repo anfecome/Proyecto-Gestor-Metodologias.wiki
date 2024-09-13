@@ -9,7 +9,7 @@
 | Actor | < < Usuario funcional > >|
 | Requerimiento  base  | < < RQ01 > >|
 | Precondiciones  | < < Que la cuenta de usuario a la que se intenta acceder exista en el sistema > > |
-| Postcondiciones | < < Acceso a la interfaz de la aplicació > >  |
+| Postcondiciones | < < Acceso a la interfaz de la aplicación > >  |
 | Mockup| < < Imagen de referencia > > |
 
 ## Flujo
