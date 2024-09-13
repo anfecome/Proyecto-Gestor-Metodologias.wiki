@@ -3,7 +3,7 @@
 | Código      |    Descripción                  | Rol           | Usuario Funcional|
 | ---------------- | -------------------------------------------------- | ------------- |------------------|       
 | RQ01    | Autenticar a los usuarios del sistema mediante el uso de cuentas de usuario (con nombre de usuario y contraseña) (la aplicación podrá mantener la sesión iniciada si el usuario así lo desea)| Usuario | Profesor |
-| RQ02    | Cambiar contraseña si el usuario lo requiere (recomendar si después de 3 intentos ingresa con contraseña incorrecta) (añadir la opción de cambiar contraseña en la sección "perfil") | Usuario | Profesor
+| RQ02    | Restablecer la contraseña de acceso si el usuario lo requiere (recomendar si después de 3 intentos ingresa con contraseña incorrecta) (añadir la opción de cambiar contraseña en la sección "perfil") | Usuario | Profesor
 | RQ03    | Permitir a los usuarios autenticados crear nuevos proyectos a través del menú de operaciones, el usuario deberá añadir una descripción del proyecto, un tiempo de vencimiento y podrá voluntariamente añadir tareas, como también compartir el enlace del proyecto para un administrador o un editor  | Usuario | Profesor |
 | RQ04    | Permitir a los usuarios autenticados unirse a proyectos existentes a través de un link generado por el creador del proyecto, la opción deberá estar en el menú de operaciones | Usuario | Profesor
 | RQ05   | Realizar un listado de los proyectos creados en el sistema de tal forma que se puedan ver cuántos proyectos hay en total (cerrados y pendientes), deberá estar en el menú de operaciones| Usuario | Profesor|                 
