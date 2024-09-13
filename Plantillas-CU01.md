@@ -2,7 +2,7 @@
 
 | Campo| Información|
 | -----| ---- |
-| Desarrollador | @usuario - 10/09/2024|
+| Desarrollador | Andrés Correcha - 10/09/2024|
 | Nombre | < < Autenticar usuarios en el sistema > > |
 | Descripción | < < Los usuarios ingresan a su cuenta de usuario mediante su nombre de usuario y su contraseña > > |
 | Datos salida| < < Autenticación exitosa / Autenticación fallida > >  |
