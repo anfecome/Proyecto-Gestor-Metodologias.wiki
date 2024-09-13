@@ -7,7 +7,7 @@
 | Descripción | < < Los usuarios ingresan a su cuenta de usuario mediante su nombre de usuario y su contraseña > > |
 | Datos salida| < < Autenticación exitosa / Autenticación fallida > >  |
 | Actor | < < Usuario funcional > >|
-| Requerimiento  base  | < < N/A > >|
+| Requerimiento  base  | < < RQ01 > >|
 | Precondiciones  | < < Que la cuenta de usuario a la que se intenta acceder exista en el sistema > > |
 | Postcondiciones | < < Acceso a la interfaz de la aplicació > >  |
 | Mockup| < < Imagen de referencia > > |
