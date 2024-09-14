@@ -11,6 +11,7 @@ Análisis
 * [Plantilla CU02](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Plantilla-CU02)
 * [Plantilla CU03](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Plantilla-CU03)
 * [Plantilla CU04](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Plantilla-CU04)
+* [Plantilla CU05](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Plantilla-CU05)
 
 ***
 
