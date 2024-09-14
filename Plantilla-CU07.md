@@ -8,7 +8,7 @@
 | Datos salida| < < La(s) tarea(s) han sido creadas satisfactoriamente > >  |
 | Actor | < < Usuario funcional > >|
 | Requerimiento  base  | < < RQ07 > >|
-| Precondiciones  | < < Que el usuario esté autenticado como administrador > > |
+| Precondiciones  | < < Que el usuario esté autenticado como administrador y que el proyecto exista en el sistema > > |
 | Postcondiciones | < < N/A > >  |
 | Mockup| < < Imagen de referencia > > |
 
