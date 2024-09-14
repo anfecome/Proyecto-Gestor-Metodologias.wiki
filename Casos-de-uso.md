@@ -10,3 +10,4 @@
 | [CU08](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Plantilla-CU08) |Listar tareas            | Media | Profesor|
 | [CU09](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Plantilla-CU09) |Asignar tiempos          | Alta | Profesor|
 | [CU10](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Plantilla-CU10) |Asignar responsables     | Alta | Profesor|
+| [CU11](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Plantilla-CU11) |Modificar tareas         | Media | Profesor|
