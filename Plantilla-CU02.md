@@ -2,7 +2,7 @@
 
 | Campo| Información|
 | -----| ---- |
-| Autor | Andrés Correcha - fecha en formato 12/09/2024 |
+| Autor | Andrés Correcha - 12/09/2024 |
 | Nombre | < < Restablecer contraseña > > |
 | Descripción | < < Permite a los usuarios restablecer su contraseña de acceso al sistema. En caso que algún usuario intente autenticarse con una contraseña errónea, la aplicación le sugiere realizar el proceso de recuperación de contraseña > > |
 | Datos salida| < < Contraseña actualizada > >  |
