@@ -14,3 +14,4 @@
 | [CU12](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Plantilla-CU12) |Eliminar tareas          | Baja | Profesor |
 | [CU13](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Plantilla-CU13) |Filtrar tareas pendientes | Media| Profesor|
 | [CU14](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Plantilla-CU14) |Crear perfiles de usuario| Media | Profesor|
+| [CU15](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Plantilla-CU15) |Buscar tareas            | Media | Profesor|
