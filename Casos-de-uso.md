@@ -2,5 +2,6 @@
 | ---------------- | ------------------------------| ------------- |      
 | [CU01](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Plantillas-CU01)|Autenticar a los usuarios| Alta | Profesor |
 | [CU02](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Plantilla-CU02) |Restablecer la contraseña| Media | Profesor|
-| [CU03](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Plantilla-CU03) |Crear proyectos          | Media | Profesor|
+| [CU03](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Plantilla-CU03) |Crear proyectos          | Alta | Profesor|
 | [CU04](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Plantilla-CU04) |Unirse a proyectos       | Media | Profesor|
+| [CU05](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Plantilla-CU05) |Listar proyectos         | Media | Profesor|
