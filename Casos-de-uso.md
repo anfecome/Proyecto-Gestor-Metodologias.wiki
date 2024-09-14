@@ -5,3 +5,4 @@
 | [CU03](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Plantilla-CU03) |Crear proyectos          | Alta | Profesor|
 | [CU04](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Plantilla-CU04) |Unirse a proyectos       | Media | Profesor|
 | [CU05](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Plantilla-CU05) |Listar proyectos         | Media | Profesor|
+| [CU06](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Plantilla-CU06) |Modificar proyectos      | Media | Profesor|
