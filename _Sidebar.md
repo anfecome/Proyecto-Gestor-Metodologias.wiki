@@ -11,7 +11,7 @@ Análisis
 ***
 
 Diseño 
-* [Diseño UML de la solución](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Dise%C3%B1o-UML-de-la-soluci%C3%B3n)
+
 * [Diagrama de casos de uso](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Diagrama-de-casos-de-uso)
 
 
