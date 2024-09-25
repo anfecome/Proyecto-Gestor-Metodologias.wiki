@@ -10,6 +10,6 @@
 | [CU08](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Plantilla-CU07) |Crear tareas             | Alta | Profesor|
 | [CU09](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Plantilla-CU08) |Listar tareas            | Media | Profesor|
 | [CU10](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Plantilla-CU11) |Modificar tareas         | Media | Profesor|
-| [CU11](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Plantilla-CU10) |Eliminar tareas          | Baja | Profesor |
+| [CU11](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Plantilla-CU12) |Eliminar tareas          | Baja | Profesor |
 | [CU12](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Plantilla-CU11) |Filtrar tareas pendientes | Media| Profesor|
 | [CU13](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Plantilla-CU13_) |Buscar tareas            | Media | Profesor|
