@@ -11,11 +11,8 @@
 | RQ07    | Modificar los proyectos creados en el sistema, en los que se podrá modificar la descripción, el tiempo de vencimiento, eliminar o agregar usuarios (administradores), marcar tareas como cerradas, cambiar descripción y plazo de vencimiento de tareas. También se podrán establecer preferencias de notificaciones (personalmente)| Usuario | Profesor | 
 | RQ08    | Crear las tareas necesarias para el correcto desarrollo del proyecto, y en algunos casos se deberá modificar el proyecto para crear más tareas en caso de ser necesario | Usuario | Profesor |
 | RQ09    | Listar las tareas del proyecto, deberá mostrarse en cada proyecto, deberá incluir la descripción de la tarea, los usuarios asignados y el tiempo de vencimiento  | Usuario | Profesor |
-| RQ10    | Asignar los tiempos para la ejecución del proyecto (total) y de cada una de sus tareas (parciales), en las cuales el administrador del proyecto es el encargado de analizar las etapas del proyecto y posteriormente determina las tareas necesarias para el desarrollo del proyecto| Usuario | Profesor |
-| RQ11    | Asignar el/los responsable(s) de cada una de las tareas creadas en el proyecto. Cada tarea deberá tener como mínimo a una persona encargada, y en caso de requerirse podrán asignarse más personas para una tarea. | Usuario | Profesor |
-| RQ12    | Modificar las tareas del proyecto en término de plazos y usuarios responsables, casos en los cuales se debe contemplar el cronograma del proyecto y las repercusiones que pueda traer sobre el mismo | Usuario | Profesor |
-| RQ13    | Eliminar algunas tareas del proyecto, siempre y cuando éstas no hagan parte de la ruta crítica del proyecto.| Usuario | Profesor |
-| RQ14    | Listar las tareas que estén pendientes y con base en el listado se debe alertar a las personas encargadas de las tareas | Usuario | Profesor |
-| RQ15    | Crear un perfil de usuario para cada colaborador involucrado en el proyecto, de manera que permita consultar su historial (en cuántos proyectos ha trabajado, habilidades, etc) | Usuario | Profesor |
-| RQ16    | Buscar las tareas del proyecto a partir de su título o responsable asignado. De igual manera, al buscar a una persona debe mostrar las tareas que tenga asignadas.  | Usuario | Profesor |
+| RQ10    | Modificar las tareas del proyecto en término de plazos y usuarios responsables, casos en los cuales se debe contemplar el cronograma del proyecto y las repercusiones que pueda traer sobre el mismo | Usuario | Profesor |
+| RQ11    | Eliminar tareas del proyecto, siempre y cuando éstas no hagan parte de la ruta crítica del proyecto.| Usuario | Profesor |
+| RQ12    | Listar las tareas que estén pendientes y con base en el listado se debe alertar a las personas encargadas de las tareas | Usuario | Profesor |
+| RQ13    | Buscar las tareas del proyecto a partir de su título o responsable asignado. De igual manera, al buscar a una persona debe mostrar las tareas que tenga asignadas.  | Usuario | Profesor |
 
