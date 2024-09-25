@@ -2,7 +2,7 @@
 
 | Campo| Información|
 | -----| ---- |
-| Desarrollador | Andrés Correcha - 12/09/2024|
+| Desarrollador | Andrés Correcha - 12/09/2024 / Juan Cangrejo - 24/09/2024|
 | Nombre | < < Crear cuenta de usuario > > |
 | Descripción | < < Los usuarios crean su propia cuenta de usuario mediante el diligenciamiento de un formulario en el que deberán digitar un nombre de usuario y una contraseña > > |
 | Datos salida| < < Cuenta creada / Cuenta no creada > >  |
