@@ -2,7 +2,7 @@
 
 | Campo| Información|
 | -----| ---- |
-| Desarrollador | Andrés Correcha - 12/09/2024|
+| Desarrollador | Andrés Correcha - 12/09/2024 / Juan Cangrejo - 24/09/2024|
 | Nombre | < < Crear proyectos > > |
 | Descripción | < < Los usuarios autenticados en la aplicación pueden crear nuevos proyectos mediante el menú de operaciones. Además, el usuario deberá añadir una descripción del proyecto y definir el plazo del mismo, así como también agregar usuarios en rol de colaboradores al proyecto> > |
 | Datos salida| < < Proyecto creado > >  |
