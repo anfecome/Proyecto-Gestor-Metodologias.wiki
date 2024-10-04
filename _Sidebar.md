@@ -14,4 +14,8 @@ Diseño
 
 * [Diagrama de casos de uso](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Diagrama-de-casos-de-uso)
 
+***
+
+* [Plan de pruebas](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/_new)
+
 
