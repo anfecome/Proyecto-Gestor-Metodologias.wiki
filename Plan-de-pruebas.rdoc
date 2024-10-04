@@ -1,0 +1,3 @@
+|Escenario|Descripción|Precondiciones|Pasos de la prueba|Resultado obtenido|Calificación|Observaciones|
+|---------|-----------|--------------|------------------|------------------|------------|-------------|
+| 1. Crear cuenta de usuario | Los usuarios crean su propia cuenta de usuario mediante el diligenciamiento de un formulario en el que deberán digitar un nombre de usuario y una contraseña |  |
