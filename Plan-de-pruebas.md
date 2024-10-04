@@ -1,1 +1,2 @@
-|Escenario| Descripción | Precondiciones | Pasos de la prueba | Resultado obtenido | Calificación | Observaciones |
+|Escenario|Descripción|Precondiciones|Pasos de la prueba|Resultado obtenido|Calificación| 
+|---------|-----------|--------------|------------------|------------------|------------|
