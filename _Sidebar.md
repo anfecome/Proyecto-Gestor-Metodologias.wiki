@@ -16,6 +16,8 @@ Diseño
 
 ***
 
+Plan de pruebas
+
 * [Plan de pruebas](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/_new)
 
 
