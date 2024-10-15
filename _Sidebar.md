@@ -13,6 +13,7 @@ Análisis
 Diseño 
 
 * [Diagrama de casos de uso](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Diagrama-de-casos-de-uso)
+* [Diagrama de clases](https://github.com/anfecome/Proyecto-Gestor-Metodologias/wiki/Diagrama-de-clases)
 
 ***
 
