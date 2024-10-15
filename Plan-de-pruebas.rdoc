@@ -1,3 +1,1 @@
-| Escenario | Descripción | Precondiciones | Pasos de la prueba | Resultado obtenido | Calificación | Observaciones |
-| -------- | -------------------- | -------------------- | --------------- | ----------| ----------- | ------------- |
-| 1. Crear cuenta de usuario | Los usuarios registran su cuenta diligenciando sus datos y estableciendo usuario y contraseña | El usuario no debe tener una cuenta que ya se encuentre registrada | 1. Abrir la aplicación. 2 Hacer clic en registrar cuenta. 3. Rellenar los campos requeridos. 4. Crear la cuenta | Tener una cuenta registrada | | | |
+[Plan de pruebas.docx](https://github.com/user-attachments/files/17386288/Plan.de.pruebas.docx)
